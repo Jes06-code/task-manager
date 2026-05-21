@@ -1,0 +1,26 @@
+.task-manager {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  padding: 1.75rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  transition: box-shadow var(--transition-base);
+}
+
+@media (min-width: 640px) {
+  .task-manager {
+    padding: 2rem;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .task-manager {
+    padding: 1.25rem;
+    gap: 1.5rem;
+    border-radius: var(--radius-lg);
+  }
+}
